@@ -108,7 +108,7 @@ export default function ClosingSlide() {
           </button>
 
           {/* Native share (mobile) */}
-          {typeof navigator !== "undefined" && navigator.share && (
+          {typeof navigator !== "undefined" && typeof navigator.share === "function" && (
             <button
               onClick={nativeShare}
               className="w-full bg-white/5 text-white/70 font-medium py-3 px-6 rounded-full flex items-center justify-center gap-2 tap-feedback"
