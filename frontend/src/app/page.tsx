@@ -107,13 +107,13 @@ export default function Home() {
 
       {/* Desktop right-side rail - only on desktop */}
       {!isMobile && (
-        <div className="fixed right-6 top-1/2 -translate-y-1/2 z-50 flex flex-col gap-2">
+        <div className="fixed right-4 top-1/2 -translate-y-1/2 z-50 flex flex-col gap-1.5 opacity-40 hover:opacity-80 transition-opacity duration-300">
           {SLIDES.map((_, i) => (
             <button
               key={i}
               onClick={() => goToSlide(i)}
-              className={`w-2 h-8 rounded-full transition-all duration-300 ${
-                i === activeSlide ? "bg-white" : "bg-white/20 hover:bg-white/40"
+              className={`w-1 rounded-full transition-all duration-300 ${
+                i === activeSlide ? "h-4 bg-white" : "h-2 bg-white/50 hover:bg-white/80"
               }`}
               aria-label={`Go to slide ${i + 1}`}
             />

@@ -156,18 +156,6 @@
   opacity: 0.9;
 }
 
-/* Story dots */
-.story-dot {
-  @apply h-1 rounded-full transition-all duration-300;
-}
-
-.story-dot-active {
-  @apply bg-white;
-}
-
-.story-dot-inactive {
-  @apply bg-white/30;
-}
 
 /* Gradient overlays */
 .gradient-fade-bottom {
